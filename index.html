@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<title>Üç Ayar</title>
+<meta name="description" content="Her kategoride üç ürün: gümüş, altın ve platin. Fiyatı, performansı ve farkı tek bakışta gör.">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#1e3237">
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="apple-touch-icon" href="ikon/192.png">
+<link rel="icon" href="ikon/192.png">
+<link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+<header>
+  <a class="logo" href="#ust"><svg viewBox="0 0 30 26" aria-hidden="true"><rect y="14" width="8" height="12" rx="1.5" fill="#98a3ac"/><rect x="11" y="7" width="8" height="19" rx="1.5" fill="#dba524"/><rect x="22" width="8" height="26" rx="1.5" class="lp"/></svg><span data-ad>Üç Ayar</span></a>
+  <nav aria-label="Sayfa">
+    <a href="#karsilastirma">Karşılaştırma</a>
+    <a href="#kategoriler">Kategoriler</a>
+    <a href="#nasil">Nasıl seçiyoruz</a>
+  </nav>
+</header>
+
+<main id="ust">
+  <div class="secim scroll" id="secim" role="group" aria-label="Kategori seç"></div>
+
+  <section class="sahne" id="sahne" aria-live="polite">
+    <div class="giris">
+      <h1>Her bütçeye bir <span id="katAd">flash bellek</span></h1>
+      <p>Giriş, orta ve üst seviyede birer ürün.</p>
+    </div>
+    <!-- üç ürün js/uygulama.js tarafından buraya eklenir -->
+  </section>
+
+  <section class="bant" id="karsilastirma">
+    <div class="ic deger">
+      <div>
+        <h2 id="bulgu"></h2>
+        <p id="karar"></p>
+        <div id="adimlar" class="adimlar"></div>
+      </div>
+      <figure>
+        <figcaption id="grafikAd"></figcaption>
+        <div class="grafik" id="fiyatli"><svg id="egri" role="img" aria-label="Üç ürünün fiyat ve performans puanı grafiği"></svg><div id="ipucu" role="status" hidden></div></div>
+        <div id="puanlar" hidden></div>
+        <p class="olcut">Puan, aşağıdaki özelliklerden paylarına göre hesaplanır. <a href="#hesap">Hesabı gör</a></p>
+      </figure>
+    </div>
+    <div class="ic">
+      <h2>Para nereye gidiyor?</h2>
+      <div id="ozellikler" class="ozellikler"></div>
+      <details id="hesap"><summary>Puan hesabını ve bütün değerleri göster</summary><table id="tablo"></table></details>
+    </div>
+  </section>
+
+  <aside class="reklamBant" id="googleYeri" aria-label="Reklamlar" hidden></aside>
+
+  <section class="bant koyu" id="kategoriler">
+    <div class="ic">
+      <h2>Bütçen hangi seviyeye yetiyor?</h2>
+      <div class="filtre">
+        <label for="ara">Kategori ara<input id="ara" type="search" placeholder="Örneğin kulaklık" autocomplete="off"></label>
+        <label for="butce"><span>Bütçe: <output id="butceYazi" for="butce"></output></span><input id="butce" type="range" min="100" step="50"></label>
+      </div>
+      <div id="liste" class="liste"></div>
+    </div>
+  </section>
+
+  <section class="bant altin" id="nasil">
+    <div class="ic nasil">
+      <h2>Üç ürün, daha fazlası değil</h2>
+      <div><h3>Gümüş</h3><p>İşini gören en ucuz seçenek. Ara sıra kullanacaksan burada dur.</p></div>
+      <div><h3>Altın</h3><p>Fiyat ile performansın dengelendiği nokta. Çoğu kategoride önerimiz bu.</p></div>
+      <div><h3>Platin</h3><p>En iyi performans. Farkı her gün kullanacaksan parasını hak eder.</p></div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="ic">
+    <p data-ad>Üç Ayar</p>
+    <p id="not"></p>
+    <nav aria-label="Bilgiler"><a href="bilgi.html#iletisim">İletişim</a><a href="bilgi.html#puan">Puanlar ve öneriler</a><a href="bilgi.html#reklam">Reklam ve komisyon</a><a href="bilgi.html#gizlilik">Gizlilik</a></nav>
+  </div>
+</footer>
+
+<script src="js/urunler.js"></script>
+<script src="js/fiyatlar.js"></script>
+<script src="js/hesap.js"></script>
+<script src="js/cizimler.js"></script>
+<script src="js/kart.js"></script>
+<script src="js/uygulama.js"></script>
+<script src="js/reklam.js"></script>
+</body>
+</html>
